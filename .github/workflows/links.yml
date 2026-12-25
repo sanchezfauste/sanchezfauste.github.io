@@ -1,0 +1,24 @@
+name: links
+
+# Every address that the website links, once a week: the websites of the
+# applications change on their own. Not part of the checks of a pull request,
+# which must not depend on other sites.
+
+on:
+  schedule:
+    - cron: '23 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: scripts/build.py --live
