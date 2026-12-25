@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="{{ language }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ attr:description }}">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="{{ root }}favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{ root }}style.css">
+{{ alternates }}
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./"><img src="{{ root }}favicon.svg" alt="" width="28" height="28"> sanchezfauste.com</a>
+  <nav aria-label="{{ attr:nav }}">
+    <a href="#contact">{{ contact }}</a>
+    <a href="https://github.com/sanchezfauste">GitHub</a>
+    {{ menu }}
+  </nav>
+</header>
+
+<main>
+  {{ ai-notice }}
+  <section class="hero">
+    <h1>Marc Sánchez Fauste</h1>
+    <p class="pitch">{{ pitch }}</p>
+  </section>
+
+  <section aria-labelledby="family">
+    <h2 id="family">{{ family }}</h2>
+    <p class="intro">{{ family-intro }}</p>
+    <ul class="projects">
+{{ projects }}
+    </ul>
+    <article class="library">
+      <h3><a href="https://github.com/sanchezfauste/fauste-core">Fauste Core</a></h3>
+      <p>{{ core }}</p>
+    </article>
+  </section>
+
+  <section aria-labelledby="others">
+    <h2 id="others">{{ others }}</h2>
+    <ul class="others">
+      <li><h3><a href="https://github.com/sanchezfauste/SuitePY">SuitePY</a></h3>
+        <p>{{ suitepy }}</p></li>
+      <li><h3><a href="https://github.com/sanchezfauste/bPortal">bPortal</a></h3>
+        <p>{{ bportal }}</p></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">{{ contact }}</h2>
+    <p class="intro">{{ contact-text }}</p>
+  </section>
+</main>
+
+<footer>
+  <p>© Marc Sánchez Fauste · <a href="https://github.com/sanchezfauste/sanchezfauste.github.io">{{ source }}</a></p>
+</footer>
+<script src="{{ root }}site-language.js"></script>
+<script src="{{ root }}landing-language.js"></script>
+</body>
+</html>
